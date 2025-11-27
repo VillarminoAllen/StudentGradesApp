@@ -1,0 +1,43 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:weightSum="5">
+
+        <TextView
+            android:id="@+id/text_course_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:textSize="16sp"
+            android:textColor="@color/dark_blue"
+            android:text="Course Name Example" />
+
+        <TextView
+            android:id="@+id/text_letter_grade"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"  android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="A" />
+
+        <TextView
+            android:id="@+id/text_percentage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"  android:layout_weight="1"
+            android:gravity="end"
+            android:textSize="14sp"
+            android:text="92.5%" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

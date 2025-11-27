@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="primary_blue">#1976D2</color>
+    <color name="dark_blue">#0D47A1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F0F0F0</color>
+    <color name="grade_pass">#4CAF50</color>
+    <color name="grade_fail">#F44336</color>
+</resources>
